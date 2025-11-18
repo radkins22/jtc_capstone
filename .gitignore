@@ -1,0 +1,16 @@
+# Files to ignore in git
+
+# Environment variables file (contains secret API key)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Study data files (user's personal data)
+data/
+
+# Virtual environment
+venv/
+env/

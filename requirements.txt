@@ -1,0 +1,9 @@
+# Study Buddy Chatbot - Required Python Packages
+# These packages are needed to run the application
+
+# Anthropic SDK - Used to call Claude AI API
+anthropic==0.39.0
+
+# Python-dotenv - Loads environment variables from .env file
+# This keeps our API keys secure and out of the code
+python-dotenv==1.0.0
